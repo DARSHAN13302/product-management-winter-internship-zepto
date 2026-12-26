@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or adapt this portfolio case study, please cite it as follows."
+title: "Zepto Product Management Case Study"
+authors:
+  - family-names: "S S"
+    given-names: "Darshan"
+date-released: 2026-12-26
+version: "1.0.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/DARSHAN13302/product-management-winter-internship-zepto"
+keywords:
+  - product-management
+  - product-discovery
+  - product-requirements-document
+  - quick-commerce
+  - RICE-prioritisation
+  - customer-experience
