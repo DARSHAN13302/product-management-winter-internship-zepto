@@ -2,31 +2,29 @@
 
 > Product Management Winter Internship portfolio | December 2026 – January 2027
 
-This repository contains four structured product-management deliverables analysing the Zepto quick-commerce app and proposing an **Order Assurance Center** concept for item-level issue reporting and resolution.
+This repository contains four connected product-management reports analysing the Zepto quick-commerce app and proposing an **Order Assurance Center** concept for item-level issue reporting and resolution.
 
-**This is an independent learning and portfolio case study. It is not commissioned, sponsored, reviewed, or endorsed by Zepto.** The proposed feature is a student concept, not a claim about Zepto's current roadmap or systems.
+**Independent portfolio case study:** this work is not commissioned, sponsored, reviewed, or endorsed by Zepto. The proposed feature is a student concept, not a claim about Zepto's current roadmap or systems.
 
 ## Case-study overview
 
-The work follows a connected product-management sequence:
-
-1. **Study a Product** — product overview, user groups, business model, key features, customer journey, and a synthesis of 20 public Google Play reviews.
-2. **Find the Opportunity** — select the product/fulfilment complaint theme, frame the user problem, compare public competitor support journeys, propose six ideas, and prioritise them with RICE.
-3. **Write the PRD** — define the Order Assurance Center MVP, user stories, requirements, out-of-scope items, open questions, edge cases, and three screen concepts.
-4. **Plan Launch and Metrics** — define the North Star and supporting metrics, an A/B test, a three-month roadmap, and launch risks.
+1. **Study a Product** — product overview, user groups, business model, key features, customer journey, and synthesis of 20 public Google Play reviews.
+2. **Find the Opportunity** — problem framing, competitor comparison, six feature ideas, and RICE prioritisation.
+3. **Write the PRD** — MVP goal, user stories, functional requirements, scope boundaries, open questions, edge cases, and three screen concepts.
+4. **Plan Launch and Metrics** — North Star and supporting metrics, A/B test design, three-month roadmap, and launch risks.
 
 ## Repository contents
 
 | Path | Description |
 | --- | --- |
-| `reports/Week_1_Study_a_Product_Zepto.docx` | Week 1 product teardown and review synthesis |
-| `reports/Week_2_Find_the_Opportunity_Zepto.docx` | Week 2 opportunity framing and RICE prioritisation |
-| `reports/Week_3_Write_the_PRD_Zepto.docx` | Week 3 PRD, edge cases, and screen concepts |
-| `reports/Week_4_Plan_Launch_and_Metrics_Zepto.docx` | Week 4 launch and measurement plan |
-| `reports/Portal_Descriptions_4_Weeks.docx` | Four 200+ word descriptions prepared for the internship portal |
-| `reports/Portal_Descriptions_4_Weeks.txt` | Plain-text versions of the portal descriptions |
-| `wireframes/` | Three low-fidelity screen concepts for the proposed feature |
-| `deliverables/Product_Management_Internship_Submissions.zip` | Complete Word-document submission bundle |
+| [Week 1 — Study a Product](reports/week-1-study-a-product.md) | Zepto product teardown and 20-review synthesis |
+| [Week 2 — Find the Opportunity](reports/week-2-find-the-opportunity.md) | Problem statement, competitor positioning, and RICE table |
+| [Week 3 — Product Requirements Document](reports/week-3-product-requirements-document.md) | MVP PRD, edge cases, and screen concepts |
+| [Week 4 — Launch and Metrics](reports/week-4-launch-and-metrics.md) | North Star metric, A/B test, roadmap, and mitigations |
+| [Portal descriptions](reports/portal-descriptions-4-weeks.txt) | Four 200+ word internship submission descriptions |
+| [Screen 1 — Select item](wireframes/screen-1-select-item.svg) | Low-fidelity item selection wireframe |
+| [Screen 2 — Issue and evidence](wireframes/screen-2-issue-evidence.svg) | Low-fidelity issue selection and evidence wireframe |
+| [Screen 3 — Track resolution](wireframes/screen-3-track-resolution.svg) | Low-fidelity case status wireframe |
 
 ## Product opportunity
 
@@ -37,10 +35,11 @@ The proposal deliberately separates **case decision** from **payment settlement*
 ## Research method and limitations
 
 - The Week 1 analysis uses a point-in-time sample of 20 publicly visible Google Play reviews for the Zepto consumer app, read in the store's default "Most relevant" view on 26 December 2026.
-- Review text was paraphrased and grouped by a primary complaint theme. The sample is small, self-selected, and not statistically representative of all Zepto customers or orders. Theme percentages describe this sample only; they are not company-wide rates.
-- Competitor observations are based on public product/store information and are not a full hands-on audit of every current app version or market.
+- Review text is paraphrased and grouped by a primary complaint theme. The sample is small, self-selected, and not statistically representative of all Zepto customers or orders. Theme percentages describe this sample only; they are not company-wide rates.
+- Competitor observations are based on public product/store information and are not a full hands-on audit of every current app version or market. Public gallery screenshots can be opened from the official store listings linked in Week 2.
 - RICE reach, impact, confidence, and effort values are analyst estimates used to explain prioritisation. They are not Zepto internal analytics or validated forecasts.
 - Feature behaviour, eligibility rules, service levels, and roadmap dates are proposals requiring discovery, legal/policy review, engineering validation, and experimentation before any real launch.
+- The Markdown reports are readable repository editions of the Word submission reports. Original Word deliverables were prepared separately for the internship portal.
 
 ## Public product references
 
